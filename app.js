@@ -391,7 +391,7 @@ function getSubtitleForRoute(main, sub) {
     'poems': '문학사적 의의와 독보적 서정을 담은 박영근 대표시 10선 원문 및 심층 해설',
     'journey': '수유리에서 별자리에 누워 흘러가다까지 5단계 문학 발전사',
     'books': '실천문학사, 창작과비평사, 청사, 풀빛 등 한국 대표 출판사에서 출간된 박영근 시인의 제1시집부터 유고시집·전집 전권 컬렉션',
-    'monument': '솔아문학예술관 및 부천에 건립된 박영근 시비와 시대의 노래 「솔아 솔아 푸른 솔아」',
+    'monument': '솔아문학예술관 및 부평에 건립된 박영근 시비와 시대의 노래 「솔아 솔아 푸른 솔아」',
 
     // 3. ARCHIVE
     'exhibition': '박영근 시인 특별 유품전 및 박지현 갤러리 생태·현대미술 상설 기획 전시',
@@ -961,16 +961,16 @@ function getSubpageHTML(main, sub) {
               </div>
             </div>
 
-            <!-- 2. 부천 박영근 시비 -->
-            <div class="visual-gallery-card" data-lightbox="assets/images/박영근시비.jpg" data-caption="부천 박영근 시비 (「솔아 솔아 푸른 솔아」 친필 각석)">
+            <!-- 2. 부평 박영근 시비 -->
+            <div class="visual-gallery-card" data-lightbox="assets/images/박영근시비.jpg" data-caption="부평 박영근 시비 (「솔아 솔아 푸른 솔아」 친필 각석)">
               <div class="visual-img-container" style="height: 260px;">
-                <img src="assets/images/박영근시비.jpg" alt="부천 박영근 시비" style="object-fit: cover; object-position: center center;">
+                <img src="assets/images/박영근시비.jpg" alt="부평 박영근 시비" style="object-fit: cover; object-position: center center;">
                 <span class="visual-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <div class="visual-card-body">
-                <div class="visual-card-tag">BUCHEON MEMORIAL MONUMENT</div>
-                <div class="visual-card-title">부천 박영근 시비</div>
-                <div class="visual-card-desc">경기도 부천 솔안공원에 건립된 시인의 대표작 「솔아 솔아 푸른 솔아」 친필 각석 시비</div>
+                <div class="visual-card-tag">BUPYEONG MEMORIAL MONUMENT</div>
+                <div class="visual-card-title">부평 박영근 시비</div>
+                <div class="visual-card-desc">인천 부평 신트리공원에 건립된 시인의 대표작 「솔아 솔아 푸른 솔아」 친필 각석 시비</div>
               </div>
             </div>
 
@@ -1023,17 +1023,17 @@ function getSubpageHTML(main, sub) {
             </div>
           </div>
 
-          <!-- Section 2: Bucheon Monument & Sola Song -->
+          <!-- Section 2: Bupyeong Monument & Sola Song -->
           <div style="background: var(--bg-subtle); border: 1px solid var(--border-light); padding: 36px; margin-bottom: 30px;">
             <div style="font-family: var(--font-en); font-size: 0.78rem; font-weight: 800; color: var(--accent-pine); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 8px;">
-              THE ERA'S ANTHEM &amp; BUCHEON MONUMENT
+              THE ERA'S ANTHEM &amp; BUPYEONG MONUMENT
             </div>
             <h4 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--text-primary); margin-bottom: 16px;">
               시대의 노래가 된 시, 「솔아 솔아 푸른 솔아」
             </h4>
             <p style="font-size: 0.98rem; color: var(--text-secondary); line-height: 2.05; word-break: keep-all; margin-bottom: 24px;">
               1987년 박영근 시인의 두 번째 시집 『대열』에 수록된 「솔아 솔아 푸른 솔아」(부제: 백제 6)는 백창우 작곡, 안치환과 '노래를 찾는 사람들'의 노래로 널리 불리며 1980~90년대 민주화운동 현장과 광장에서 수천만 시민들의 가슴을 울렸습니다.<br>
-              모진 샛바람 속에서도 꺾이지 않는 푸른 소나무의 기상은 절망 속에서도 꺼지지 않는 인간의 자유와 희망을 상징하며, 경기도 부천 솔안공원 시비에 시인의 친필로 각석되어 있습니다.
+              모진 샛바람 속에서도 꺾이지 않는 푸른 소나무의 기상은 절망 속에서도 꺼지지 않는 인간의 자유와 희망을 상징하며, 인천 부평 신트리공원 시비에 시인의 친필로 각석되어 있습니다.
             </p>
             <div style="font-family: var(--font-serif); font-size: 1.02rem; color: var(--text-primary); line-height: 2.1; background: #ffffff; padding: 26px 30px; border: 1px solid var(--border-light); border-left: 4px solid var(--accent-pine); display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;">
               <div>
